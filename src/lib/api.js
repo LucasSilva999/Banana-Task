@@ -2,7 +2,7 @@ import { idToken } from './auth.js';
 
 const base = (
   import.meta.env.VITE_API_BASE_URL ||
-  'https://1lubb73216.execute-api.us-east-1.amazonaws.com/prod'
+  'https://pedrolucas.grupo-01.sd.ufersa.dev.br'
 ).replace(/\/$/, '');
 
 async function request(path, options = {}) {
